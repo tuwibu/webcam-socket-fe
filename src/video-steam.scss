@@ -1,0 +1,132 @@
+#root {
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.local-video {
+  width: 100%;
+  min-height: 300px;
+  border: 2px solid #333;
+  border-radius: 8px;
+}
+
+.device-frame {
+  width: 320px;
+  height: calc(100vh - 280px);
+  background: #000;
+  border: 16px solid #000;
+  border-radius: 36px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.remote-video {
+  width: 100%;
+  height: 100%;
+  background: #000;
+}
+
+.status-bar {
+  width: 100%;
+  height: 24px;
+  background: #333;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.navigation-bar {
+  width: calc(100% - 42px);
+  height: 48px;
+  background: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-radius: 0 0 12px 12px;
+}
+
+.nav-button {
+  width: 24px;
+  height: 24px;
+  background: #ccc;
+  border-radius: 50%;
+}
+
+.nav-button.back {
+  clip-path: polygon(0 50%, 50% 100%, 50% 0);
+}
+
+.nav-button.home {
+  border-radius: 50%;
+}
+
+.nav-button.recent {
+  width: 24px;
+  height: 24px;
+  background: #ccc;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  width: 100%;
+
+  button {
+    width: 100%;
+  }
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.flex {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-fit {
+  flex: 1;
+  gap: 0;
+}
+
+.flex-justify-content-space-between {
+  justify-content: space-between;
+}
+
+.align-item-center {
+  align-items: center;
+}
