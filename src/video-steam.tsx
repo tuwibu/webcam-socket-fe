@@ -8,7 +8,7 @@ import "./video-steam.scss";
  * - Đổi URL theo server của bạn (đang dùng biến môi trường Vite)
  * - Bật auto-reconnect & log các sự kiện kết nối
  */
-const socket: Socket = io(import.meta.env.VITE_APP_API_URL, {
+const socket: Socket = io(__APP_ENV__.VITE_APP_SOCKET_URL, {
   transports: ["websocket"],
   reconnection: true,
   reconnectionAttempts: Infinity,
