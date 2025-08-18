@@ -7,7 +7,7 @@ import "./video-steam.scss";
  * Kết nối Socket.IO
  * - Đổi URL theo server của bạn
  */
-const socket = io("http://192.168.50.253:3000", {
+const socket = io(import.meta.env.VITE_APP_API_URL, {
   transports: ["websocket"],
 });
 
